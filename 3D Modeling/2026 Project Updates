@@ -1,50 +1,53 @@
-
-# CAD & Mechanical Design Projects
-
-A collection of personal CAD projects developed using Siemens NX and Onshape. These projects explore mechanical assemblies, engine mechanisms, automotive surface modeling, component design, and technical drafting.
-
-## 1. Inline-Four Engine Assembly
-**Assembly Status:** Fully Functional
+1. Inline-Four Engine Assembly
+Assembly Status: Fully Functional
 
 A detailed 3D CAD model of an inline-four internal combustion engine. The project includes individually modeled mechanical components integrated into a complete engine assembly, with functional mechanical relationships and motion.
 
-Link: https://cad.onshape.com/documents/23e51cb15f3d75dd976c4ee4/w/94d2e8ed9768d4871a21f469/e/7f8c9906577e90fcdc3bf7f4
+Onshape: https://cad.onshape.com/documents/23e51cb15f3d75dd976c4ee4/w/94d2e8ed9768d4871a21f469/e/7f8c9906577e90fcdc3bf7f4
 
-## 2. Pneumatic Engine
-**Assembly Status:** Fully Functional
+2. Pneumatic Engine
+Assembly Status: Fully Functional
 
 A pneumatic engine designed to demonstrate the conversion of compressed-air energy into mechanical motion. The model incorporates piston-cylinder mechanisms, crankshaft geometry, and interconnected components within a functional assembly.
 
-Link: https://cad.onshape.com/documents/0081fb8322f2ed0f372e53c0/w/0cbc0caed964a0c0430fcc66/e/05541c50de2abdc5de327f5c
+Onshape: https://cad.onshape.com/documents/0081fb8322f2ed0f372e53c0/w/0cbc0caed964a0c0430fcc66/e/05541c50de2abdc5de327f5c
 
-## 3. Boxer Pneumatic Engine Motorcycle
-**Assembly Status:** Semi-Functional  
-**Additional Work:** GD&T Technical Drawings
+3. Boxer Pneumatic Engine Motorcycle
+Assembly Status: Semi-Functional
+Additional Documentation: GD&T Technical Drawings and Engineering Specifications
+Original CAD Software: Siemens NX (Imported into Onshape)
 
-A motorcycle concept incorporating a boxer-style pneumatic engine configuration. The project combines engine modeling with motorcycle-level mechanical packaging, drivetrain layout, and system integration. Includes technical drawings incorporating Geometric Dimensioning and Tolerancing (GD&T).
+A motorcycle concept incorporating a boxer-style pneumatic engine configuration. The project combines engine modeling with motorcycle-level mechanical packaging, drivetrain layout, and system integration. Includes technical drawings incorporating Geometric Dimensioning and Tolerancing (GD&T), along with supporting documentation detailing engineering specifications.
 
-Link: https://cad.onshape.com/documents/71421a695b4388858946bf29/w/beb86952f2d1fcb2f995301c/e/e8bca8714e2cbb314e46982e
+Onshape: https://cad.onshape.com/documents/71421a695b4388858946bf29/w/beb86952f2d1fcb2f995301c/e/e8bca8714e2cbb314e46982e
 
-## 4. Lamborghini Body Shell
-**Project Type:** Surface Modeling
+4. Lamborghini Body Shell
+Project Type: Surface Modeling
 
 A 3D automotive body-shell model developed using surface modeling techniques. The project explores complex exterior geometry, surface continuity, and the translation of vehicle styling references into 3D CAD surfaces.
 
-Link: https://cad.onshape.com/documents/ba87075a104b292241bdaad2/w/18d61dbec0ce9618d14ed6aa/e/01d8e4d47a7a9e4a85bf7834
+Onshape: https://cad.onshape.com/documents/ba87075a104b292241bdaad2/w/18d61dbec0ce9618d14ed6aa/e/01d8e4d47a7a9e4a85bf7834
 
-## 5. Hammer Design and Modeling
-**Project Status:** Functional Models  
-**Additional Work:** Technical Drawings
+5. Hammer Design and Modeling
+Project Status: Functional Models
+Additional Documentation: Technical Drawings and Engineering Specifications
+Original CAD Software: Siemens NX (Imported into Onshape)
 
-Link: https://cad.onshape.com/documents/8e6e63d820c7ee26aac0f3a8/w/9407e031a761f49a801bf241/e/feb27c1cd46afb387ddca57c
-A tool-design project involving the development of four distinct hammer-head geometries and a corresponding hammer handle. Explores geometric variation, part modeling, and the integration of individual components into complete hammer designs. Includes technical drawings.
+A tool-design project involving the development of four distinct hammer-head geometries and a corresponding hammer handle. Explores geometric variation, part modeling, and the integration of individual components into complete hammer designs. Includes technical drawings and supporting documentation detailing project specifications.
 
-## 6. Impeller Design Collection
-**Project Type:** Component Modeling  
-**Additional Work:** Curved Impeller Technical Drawings
-A collection of 3D CAD impeller designs featuring different blade geometries and configurations. The project explores rotational component design, blade arrangement, and complex surface and solid modeling. Includes technical drawings of a curved-blade impeller.
+Onshape: https://cad.onshape.com/documents/8e6e63d820c7ee26aac0f3a8/w/9407e031a761f49a801bf241/e/feb27c1cd46afb387ddca57c
 
-Links:
+6. Impeller Design Collection
+Project Type: Component Modeling
+Additional Documentation: Curved Impeller Technical Drawings and Engineering Specifications
+Original CAD Software: Siemens NX (Imported into Onshape)
+
+A collection of 3D CAD impeller designs featuring different blade geometries and configurations. The project explores rotational component design, blade arrangement, and complex surface and solid modeling. Includes technical drawings and supporting documentation detailing impeller specifications.
+
+Onshape:
+
 https://cad.onshape.com/documents/34852fb4766c3f99e14350ae/w/ed506c8791305db5eab1540d/e/e21a532ec75bd72945d6649d
+
 https://cad.onshape.com/documents/3ce6621372b8d66b1d0d43c5/w/2d615da088bbfaa8ee4b389c/e/6c2bcdfd59fae606e43e5c8d
+
 https://cad.onshape.com/documents/213e117ad64ee8596bd4a1f9/w/04597bfed4124d6c029a8b54/e/b921ec26d3c6bc4623da539f
