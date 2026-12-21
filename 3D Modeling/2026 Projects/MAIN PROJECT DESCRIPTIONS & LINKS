@@ -1,43 +1,56 @@
+A collection of personal CAD projects developed using Siemens NX and Onshape. These projects explore mechanical assemblies, engine mechanisms, automotive surface modeling, component design, and technical drafting.
+
 1. Inline-Four Engine Assembly
+
 Assembly Status: Fully Functional
 
 A detailed 3D CAD model of an inline-four internal combustion engine. The project includes individually modeled mechanical components integrated into a complete engine assembly, with functional mechanical relationships and motion.
 
-Onshape: https://cad.onshape.com/documents/23e51cb15f3d75dd976c4ee4/w/94d2e8ed9768d4871a21f469/e/7f8c9906577e90fcdc3bf7f4
+Onshape:
+https://cad.onshape.com/documents/23e51cb15f3d75dd976c4ee4/w/94d2e8ed9768d4871a21f469/e/7f8c9906577e90fcdc3bf7f4
 
 2. Pneumatic Engine
+
 Assembly Status: Fully Functional
 
 A pneumatic engine designed to demonstrate the conversion of compressed-air energy into mechanical motion. The model incorporates piston-cylinder mechanisms, crankshaft geometry, and interconnected components within a functional assembly.
 
-Onshape: https://cad.onshape.com/documents/0081fb8322f2ed0f372e53c0/w/0cbc0caed964a0c0430fcc66/e/05541c50de2abdc5de327f5c
+Onshape:
+https://cad.onshape.com/documents/0081fb8322f2ed0f372e53c0/w/0cbc0caed964a0c0430fcc66/e/05541c50de2abdc5de327f5c
 
 3. Boxer Pneumatic Engine Motorcycle
+
 Assembly Status: Semi-Functional
 Additional Documentation: GD&T Technical Drawings and Engineering Specifications
 Original CAD Software: Siemens NX (Imported into Onshape)
 
 A motorcycle concept incorporating a boxer-style pneumatic engine configuration. The project combines engine modeling with motorcycle-level mechanical packaging, drivetrain layout, and system integration. Includes technical drawings incorporating Geometric Dimensioning and Tolerancing (GD&T), along with supporting documentation detailing engineering specifications.
 
-Onshape: https://cad.onshape.com/documents/71421a695b4388858946bf29/w/beb86952f2d1fcb2f995301c/e/e8bca8714e2cbb314e46982e
+Onshape:
+https://cad.onshape.com/documents/71421a695b4388858946bf29/w/beb86952f2d1fcb2f995301c/e/e8bca8714e2cbb314e46982e
 
 4. Lamborghini Body Shell
+
 Project Type: Surface Modeling
 
 A 3D automotive body-shell model developed using surface modeling techniques. The project explores complex exterior geometry, surface continuity, and the translation of vehicle styling references into 3D CAD surfaces.
 
-Onshape: https://cad.onshape.com/documents/ba87075a104b292241bdaad2/w/18d61dbec0ce9618d14ed6aa/e/01d8e4d47a7a9e4a85bf7834
+Onshape:
+https://cad.onshape.com/documents/ba87075a104b292241bdaad2/w/18d61dbec0ce9618d14ed6aa/e/01d8e4d47a7a9e4a85bf7834
 
 5. Hammer Design and Modeling
+
 Project Status: Functional Models
 Additional Documentation: Technical Drawings and Engineering Specifications
 Original CAD Software: Siemens NX (Imported into Onshape)
 
 A tool-design project involving the development of four distinct hammer-head geometries and a corresponding hammer handle. Explores geometric variation, part modeling, and the integration of individual components into complete hammer designs. Includes technical drawings and supporting documentation detailing project specifications.
 
-Onshape: https://cad.onshape.com/documents/8e6e63d820c7ee26aac0f3a8/w/9407e031a761f49a801bf241/e/feb27c1cd46afb387ddca57c
+Onshape:
+https://cad.onshape.com/documents/8e6e63d820c7ee26aac0f3a8/w/9407e031a761f49a801bf241/e/feb27c1cd46afb387ddca57c
 
 6. Impeller Design Collection
+
 Project Type: Component Modeling
 Additional Documentation: Curved Impeller Technical Drawings and Engineering Specifications
 Original CAD Software: Siemens NX (Imported into Onshape)
@@ -51,3 +64,17 @@ https://cad.onshape.com/documents/34852fb4766c3f99e14350ae/w/ed506c8791305db5eab
 https://cad.onshape.com/documents/3ce6621372b8d66b1d0d43c5/w/2d615da088bbfaa8ee4b389c/e/6c2bcdfd59fae606e43e5c8d
 
 https://cad.onshape.com/documents/213e117ad64ee8596bd4a1f9/w/04597bfed4124d6c029a8b54/e/b921ec26d3c6bc4623da539f
+
+7. Spur Gear Design and Gear Assembly
+
+Project Type: Mechanical Component and Assembly Modeling
+
+An exploratory CAD project involving the design of a simple spur gear and the development of a corresponding gear assembly. Focused on spur gear geometry, tooth profiles, gear meshing, and the interaction of rotating components within a mechanical system.
+
+Onshape:
+
+Simple Spur Gear Design:
+https://cad.onshape.com/documents/ed12a249aa04481ea94fb638/w/ba5ec91e5b5b11fccfd95ab7/e/c16b05104d32574eb3147e56?renderMode=0&uiState=6b29467bd5a0253d32fa2dd8
+
+Gear Assembly:
+https://cad.onshape.com/documents/26f1230304936679d757ba41/w/efc1afb3f684da79d5fb0f61/e/cd6b6ff1405848bb9f233093
