@@ -1,0 +1,23 @@
+Project 1 – Zipline Delivery Braking System
+
+Team Project
+
+Designed a system to safely decelerate a payload traveling along a zipline delivery system. Our team developed a parachute-based braking mechanism to generate aerodynamic drag and reduce the payload's velocity, providing a simple and practical approach to controlled deceleration.
+
+Project 2 – Autonomous Grid-Navigation Robot (Won 2nd place award for best tech fair pitch)
+
+Team Project
+
+Designed and developed a robot capable of autonomously navigating a 5×5 grid using radio communication. The robot implemented a depth-first search (DFS) algorithm to explore its environment and determine a route. It was also designed to adapt to dynamic environmental conditions and changes in the grid.
+
+Project 3 – Autonomous Stadium Cleaning Robot
+
+Team Project
+
+Identified stadium waste management and cleanup as a problem and developed an autonomous robotic solution. Our design focused on collecting and consolidating scattered trash by pushing it toward a centralized collection point in the stadium, reducing the need for manual cleanup.
+
+Project 4 – Python-Based Food Scoring Calculator
+
+Individual Project
+
+Developed a Python-based food scoring calculator to address a personal need for more objective dietary evaluation. The program applies weighted nutritional criteria to assign food scores, allowing for more consistent comparisons and supporting data-driven dietary decisions.
